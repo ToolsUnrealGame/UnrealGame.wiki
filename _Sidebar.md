@@ -18,6 +18,7 @@
 <li><a href="https://github.com/rapa1130/UnrealGame/wiki/%EC%96%B8%EB%A6%AC%EC%96%BC-%EC%BD%94%EB%94%A9-%ED%91%9C%EC%A4%80">언리얼 코딩 표준</a></li>
 <li><a href="https://github.com/rapa1130/UnrealGame/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-Issue-Disscusion-%EC%9D%B4%EC%9A%A9-%EA%B8%B0%EC%A4%80">깃허브 Issue/Discussion 이용 기준</a></li>
 <li><a href="https://github.com/rapa1130/UnrealGame/wiki/%EC%82%AC%EC%9A%A9%ED%95%A0-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%A0%84%EB%9E%B5">깃허브 전략</a></li>
+<li><a href="https://github.com/rapa1130/UnrealGame/wiki/%EC%96%B8%EB%A6%AC%EC%96%BC-%EC%84%9C%EB%B2%84-%EA%B0%9C%EB%B0%9C-%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC%EB%93%A4">서버 개발 참고 링크들</a></li>
 
 
 </ul>
